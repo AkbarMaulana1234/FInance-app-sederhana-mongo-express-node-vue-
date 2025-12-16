@@ -1,0 +1,21 @@
+# Dependency (Daftar belanjaan library, jangan diupload)
+node_modules/
+**/node_modules/
+
+# Hasil build (Hanya sampah kalau di GitHub)
+dist/
+build/
+
+# Keamanan (Sangat rahasia, JANGAN PERNAH diupload)
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
